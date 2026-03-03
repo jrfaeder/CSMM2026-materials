@@ -94,7 +94,7 @@
 
 **(Abramson2024)** Abramson J, Adler J, Dunger J, Evans R, Green T, Pritzel A, et al. Accurate structure prediction of biomolecular interactions with AlphaFold 3. Nature. 2024;630: 493–500. [doi:10.1038/s41586-024-07487-w](https://doi.org/10.1038/s41586-024-07487-w)
 
-**(Ruhle2023)** Ruhle B, van Dijk ADJ, Pesch L, Schulze S. Combining machine learning and mechanistic models for systems biology. Curr Opin Syst Biol. 2023;31: 100456. [doi:10.1016/j.coisb.2023.100456](https://doi.org/10.1016/j.coisb.2023.100456)
+**(Procopio2023)** Procopio A, Cesarelli G, Donisi L, Merola A, Amato F, Cosentino C. Combined mechanistic modeling and machine-learning approaches in systems biology – A systematic literature review. Computer Methods and Programs in Biomedicine. 2023;240: 107681. [doi:10.1016/j.cmpb.2023.107681](https://doi.org/10.1016/j.cmpb.2023.107681)
 
 ## Topic 16: Synthetic Biology & Gene Circuit Design
 
