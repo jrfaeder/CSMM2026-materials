@@ -109,3 +109,5 @@
 **(Horns2023)** Horns F, Martinez JA, Fan C, Haque M, Linton JM, Tobin V, Santat L, Maggiolo AO, Bjorkman PJ, Lois C, Elowitz MB. Engineering RNA export for measurement and manipulation of living cells. Cell. 2023;186: 3642-3658.e32. [doi:10.1016/j.cell.2023.06.013](https://doi.org/10.1016/j.cell.2023.06.013)
 
 **(Karig2012)** Karig DK, Iyer S, Simpson ML, Doktycz MJ. Expression optimization and synthetic gene networks in cell-free systems. Nucleic Acids Research. 2012;40: 3763–3774. [doi:10.1093/nar/gkr1191](https://doi.org/10.1093/nar/gkr1191)
+
+**(Zhou2023)** Zhou Z, et al. Engineering longevity—design of a synthetic gene oscillator to slow cellular aging. Science. 2023;380: 376–381. [doi:10.1126/science.add7631](https://doi.org/10.1126/science.add7631)
