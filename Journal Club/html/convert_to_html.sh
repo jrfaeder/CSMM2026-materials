@@ -4,7 +4,7 @@
 # Markdown already contains author-year IDs and DOI links
 # Usage: ./convert_to_html.sh
 
-INPUT="PaperList.md"
+INPUT="../PaperList.md"
 OUTPUT="PaperList.html"
 
 # Simply convert to HTML with pandoc
